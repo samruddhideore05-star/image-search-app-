@@ -59,6 +59,3 @@ Image-Search-App/
 ---
 
 
-
-* Add **screenshot properly**
-* Make repo look like **top-level portfolio project** ⭐
