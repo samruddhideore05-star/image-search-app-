@@ -1,5 +1,3 @@
-Here’s your **final polished README file** with your live link included — ready to upload 🚀
-
 ---
 
 # 🖼️ Image Search App
@@ -43,42 +41,6 @@ Image-Search-App/
 ├── style.css
 └── index.js
 ```
-
----
-
-## ▶️ How to Run the Project
-
-### Method 1:
-
-* Download or clone the repository
-* Open the folder
-* Double click on `index.html`
-
-### Method 2 (Recommended):
-
-* Open project in VS Code
-* Right click on `index.html`
-* Click **"Open with Live Server"**
-
----
-
-## 🔑 API Integration (Optional)
-
-To make the search fully functional, you can integrate an API like **Unsplash API**.
-
-Steps:
-
-1. Create an account on Unsplash
-2. Generate an API key
-3. Add the API key in `index.js`
-
----
-
-## 📸 Screenshot
-
-*(Add your project screenshot here)*
-
----
 
 ## 💡 Future Improvements
 
